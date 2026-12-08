@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121316">
+  <meta name="description" content="Plan, time, and review 30 consecutive days of data structures and algorithms practice.">
+  <title>DSA 30-Day Practice Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#today" aria-label="DSA Planner, Today">
+        <span class="brand-mark" data-icon="code" aria-hidden="true"></span>
+        <span><strong>DSA Planner</strong><small>30-Day Challenge</small></span>
+      </a>
+      <nav class="navigation" aria-label="Workspace">
+        <a href="#today" data-view="today"><span data-icon="home" aria-hidden="true"></span>Today</a>
+        <a href="#grid" data-view="grid"><span data-icon="grid" aria-hidden="true"></span>30-Day Grid</a>
+        <a href="#planner" data-view="planner"><span data-icon="sliders" aria-hidden="true"></span>Planner</a>
+        <a href="#history" data-view="history"><span data-icon="history" aria-hidden="true"></span>History</a>
+      </nav>
+      <div id="sidebar-progress" class="sidebar-progress"></div>
+      <p class="local-label"><span data-icon="shield" aria-hidden="true"></span> Saved on this device</p>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Practice workspace</span><span data-icon="chevron-right" aria-hidden="true"></span><strong id="current-view">Today</strong></div>
+        <div class="header-date"><span data-icon="calendar" aria-hidden="true"></span><time id="header-date"></time></div>
+      </header>
+      <p id="storage-message" class="storage-message" role="alert" hidden></p>
+      <main id="main" class="content" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="task-editor" aria-labelledby="editor-title">
+    <form id="task-form"></form>
+  </dialog>
+  <p id="announcement" class="visually-hidden" role="status"></p>
+  <noscript><p class="noscript">Enable JavaScript to use the DSA 30-Day Practice Planner.</p></noscript>
+</body>
+</html>
